@@ -1,0 +1,33 @@
+Gemini image prompts for Madhagoni Pavan Kalyan: generalisation beyond the training scenes
+Purpose: the study asks whether dropout helps the model generalise. These scenes keep the four target classes
+(person, car, chair, clock) recognisable but place them in settings, styles or conditions that the 490 training
+photos rarely show, so the deployed (frozen) model can be checked qualitatively on new material.
+No image is used for training or selection.
+
+01  A person reading in a bright orange armchair inside a glass greenhouse full of tropical plants, a small
+    brass clock on a side table, photographic, soft daylight.
+02  A snowy mountain village street at night with two parked cars covered in snow and a lit clock on a
+    stone tower, people in winter coats, photographic.
+03  A flat-colour vector illustration of an office: three people at desks on wheeled chairs and a round wall
+    clock, bold outlines, limited palette.
+04  An underwater-themed restaurant with blue light: people seated on chairs at tables, a large porthole-style
+    clock on the wall, photographic.
+05  A vintage black-and-white photograph of a city street in the 1950s with old cars, pedestrians in hats and
+    a street clock on a pole, film grain.
+06  A desert roadside café at noon with harsh shadows: a pickup truck, two plastic chairs outside and a
+    person in a sun hat, photographic.
+07  A child's crayon drawing of a family standing next to a red car under a sun, with a big clock on a house.
+08  A busy indoor market at night lit by neon signs: crowds of people, folding chairs at food stalls and a
+    digital clock above the entrance, photographic.
+09  An overhead drone view of a rooftop garden party: people standing and sitting on scattered chairs,
+    cars visible on the street below, photographic.
+10  A science-fiction spaceship interior rendered in 3D: crew members on futuristic chairs and a glowing
+    circular clock display, cinematic lighting.
+
+What the images show where they differ from the prompts above (checked by eye after the run):
+01  The reader's face is hidden behind a large leaf, so the person is mostly visible as legs, hands and torso.
+06  The person wears a cowboy hat rather than a sun hat and sits on one of the two plastic chairs, so the chairs are partly hidden.
+07  "ME" sits under the tallest (father) figure on the left, and "MOM DAD" are written together on the right under the house, away from the mother figure. The clock is the whole front of the house rather than a separate object.
+08  The clock is a digital display (20:45), not a dial, and hangs above the market corridor rather than clearly above an entrance; the shop signs are garbled pseudo text.
+09  The view is an oblique aerial view, not straight overhead, so people and chairs are seen at an angle and the cars are small.
+10  The "glowing circular clock" reads as a radar or navigation display with several hands, so whether it counts as a clock is unclear.
