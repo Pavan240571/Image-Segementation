@@ -1,0 +1,12 @@
+# Packages the notebook imports. Colab ships all of them except pycocotools, which the notebook installs itself.
+# Exact versions are recorded in kt_outputs/system.json by the run.
+torch
+torchvision
+numpy
+opencv-python
+pycocotools
+pandas
+matplotlib
+pillow
+transformers    # BEiT comparator only (section 11)
+ipython         # display() in the notebook
